@@ -1,4 +1,4 @@
-# COGNITIVE_SHIELD: Secure Data Agent
+z# COGNITIVE_SHIELD: Secure Data Agent
 
 ## Elevator Pitch
 An autonomous AI Agent fortified by Auth0 that acts as a "Cognitive Firewall." It strictly processes primary data while rejecting recycled or malicious inputs, operating under the absolute filtering logic: CS = AQ * (EQ_AI + IQ_AI).
